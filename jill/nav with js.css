@@ -1,0 +1,10 @@
+#pop
+{
+    background-color: red;
+}
+
+#replace, #reload, #newTab
+{
+    background-color: purple;
+    color: white;
+}
